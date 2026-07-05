@@ -36,3 +36,4 @@ assets/images/README-assets.txt
 # Source images (original large files)
 assets/images/logo-real.png
 .vercel
+.env*
